@@ -1,0 +1,41 @@
+{
+    "name": "psc-acme/helper-inventory",
+    "description": "Package helper-inventory for psc-acme organization",
+    "type": "library",
+    "license": "MIT",
+    "authors": [
+        {
+            "name": "Philipp Scheit",
+            "email": "p.scheit@packagist.com"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "PscAcme\\HelperInventory\\": "src/"
+        }
+    },
+    "require": {
+        "php": ">=8.2",
+        "symfony/filesystem": "^7.0",
+        "guzzlehttp/guzzle": "^7.0",
+        "symfony/mailer": "^7.0",
+        "laravel/framework": "^11.0",
+        "symfony/cache": "^7.0",
+        "doctrine/doctrine-bundle": "^2.13",
+        "psc-acme/dispatcher-catalog": "^1.0"
+    },
+    "require-dev": {
+        "vimeo/psalm": "^5.0"
+    },
+    "minimum-stability": "stable",
+    "config": {
+        "secure-http": false
+    },
+    "repositories": {
+        "private-packagist": {
+            "type": "composer",
+            "url": "http://repo.packagist.com.lo/psc-acme/"
+        },
+        "packagist.org": false
+    }
+}
